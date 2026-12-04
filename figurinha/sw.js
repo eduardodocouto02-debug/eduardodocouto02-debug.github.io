@@ -1,7 +1,7 @@
-// Gerado no build. Versão 97147e832735
+// Gerado no build. Versão a336344dada4
 const PREFIX = "figurinha-";
-const CACHE = PREFIX + "97147e832735";
-const ASSETS = ["./","./assets/index-De12ep7R.js","./assets/__vite-browser-external-DkLv4XzH.js","./assets/mediabunny-aac-encoder-BpYvKog2.js","./assets/src-DLZ8i8Xg.js","./assets/index-BpT0PlPL.css","./assets/poppins-latin-400-normal-BOb3E3N0.woff","./assets/poppins-latin-400-normal-cpxAROuN.woff2","./assets/poppins-latin-600-normal-BJdTmd5m.woff","./assets/poppins-latin-600-normal-zEkxB9Mr.woff2","./assets/poppins-latin-800-normal-Bd8-pIP1.woff2","./assets/poppins-latin-800-normal-YoItoZZV.woff","./assets/titan-one-latin-400-normal-DwVbh4mi.woff2","./assets/titan-one-latin-400-normal-VZVzRR2h.woff","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./icons/apple-touch-icon.png"];
+const CACHE = PREFIX + "a336344dada4";
+const ASSETS = ["./","./assets/index-BCWB8maD.js","./assets/__vite-browser-external-DkLv4XzH.js","./assets/mediabunny-aac-encoder-BRlPharY.js","./assets/src-DLZ8i8Xg.js","./assets/index-DvXsgnOV.css","./assets/poppins-latin-400-normal-BOb3E3N0.woff","./assets/poppins-latin-400-normal-cpxAROuN.woff2","./assets/poppins-latin-600-normal-BJdTmd5m.woff","./assets/poppins-latin-600-normal-zEkxB9Mr.woff2","./assets/poppins-latin-800-normal-Bd8-pIP1.woff2","./assets/poppins-latin-800-normal-YoItoZZV.woff","./assets/titan-one-latin-400-normal-DwVbh4mi.woff2","./assets/titan-one-latin-400-normal-VZVzRR2h.woff","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./icons/apple-touch-icon.png"];
 // Só cuida dos próprios arquivos (outros apps moram no mesmo endereço).
 const SCOPE = new URL(self.registration.scope).pathname;
 const OWN = new Set(ASSETS.map((a) => new URL(a, self.registration.scope).pathname));
